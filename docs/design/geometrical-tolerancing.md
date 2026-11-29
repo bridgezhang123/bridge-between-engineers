@@ -132,7 +132,7 @@
 
 > 加工时如何考量此垂直度，过程如下：
 
-- 先车外螺纹大径及退刀槽，如下图所示（左为车外螺纹大径，右为车退刀槽）。示意图片和外螺纹加工过程均来自[该加工视频](https://www.bilibili.com/video/BV1Ng411971k/?spm_id_from=333.337.search-card.all.click&vd_source=265ffb55f3662d7284d2ecfd914f09a1)。车退刀槽时会同步车出密封端面；在后续车外螺纹等工序中，应共用一次装夹。堵头的螺纹结构参考作者整理的文章[设计见解：常见结构特征的相关标准赏析](https://www.bridgezhang.com/design/standards-of-common-structural-features/#2)。
+- 先车外螺纹大径及退刀槽，如下图所示（左为车外螺纹大径，右为车退刀槽）。示意图片和外螺纹加工过程均来自[该加工视频](https://www.bilibili.com/video/BV1Ng411971k/?spm_id_from=333.337.search-card.all.click&vd_source=265ffb55f3662d7284d2ecfd914f09a1)。车退刀槽时会同步车出密封端面；在后续车外螺纹等工序中，应共用一次装夹。堵头的退刀槽结构参考作者整理的文章[设计见解：常见结构特征的相关标准赏析](https://www.bridgezhang.com/design/standards-of-common-structural-features/#2)。
 
 <figure markdown="span">
     ![Turning-External-Thread-Major-Diameter-And-Groove](../images/docs_design/geometrical-tolerancing_Turning-External-Thread-Major-Diameter-And-Groove.jpg){ width="720" }
