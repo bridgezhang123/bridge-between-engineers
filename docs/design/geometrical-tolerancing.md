@@ -135,8 +135,8 @@
 - 先车外螺纹大径及退刀槽，如下图所示（左为车外螺纹大径，右为车退刀槽）。示意图片和外螺纹加工过程均来自[该加工视频](https://www.bilibili.com/video/BV1Ng411971k/?spm_id_from=333.337.search-card.all.click&vd_source=265ffb55f3662d7284d2ecfd914f09a1)。车退刀槽时会同步车出密封端面；在后续车外螺纹等工序中，应共用一次装夹。堵头的螺纹结构参考作者整理的文章[设计见解：常见结构特征的相关标准赏析](https://www.bridgezhang.com/design/standards-of-common-structural-features/#2)。
 
 <figure markdown="span">
-    ![车外螺纹大径及退刀槽](../images/docs_design/%E8%BD%A6%E5%A4%96%E8%9E%BA%E7%BA%B9%E5%A4%A7%E5%BE%84%E5%8F%8A%E9%80%80%E5%88%80%E6%A7%BD.jpg){ width="720" }
-    <figcaption>车外螺纹大径及退刀槽</figcaption>
+    ![Turning-External-Thread-Major-Diameter-And-Groove](../images/docs_design/geometrical-tolerancing_Turning-External-Thread-Major-Diameter-And-Groove.jpg){ width="720" }
+    <figcaption>Turning-External-Thread-Major-Diameter-And-Groove</figcaption>
 </figure>
 
 - 千分表打表测外螺纹大径的跳动值，如下图所示，示意图片来自[千分表测量视频](https://www.bilibili.com/video/BV1GV41127mt/?spm_id_from=333.337.search-card.all.click&vd_source=265ffb55f3662d7284d2ecfd914f09a1)。该图片与加工螺纹的视频并非同一出处，仅用于过程示意。
@@ -146,15 +146,15 @@
     - <mark>读数判据</mark>：千分表从靠近端面移动到靠近螺纹顶端，轴向移动读数差应 ≤ 0.025 mm（≈公差带直径 φt，最直观），即千分表指针最大变化25格。注：此处为用平面量法验圆柱公差带，单向"轴向移动读数差 ≤ 0.025"只能作过程近似；严格些应写：在相互垂直的两个轴向方位各测径向读数差 Δx、Δy，判√(Δx²+Δy²) ≤ 0.025 × L′/L（L′ 为实际测量跨距）。
 
 <figure markdown="span">
-    ![千分表打表](../images/docs_design/%E5%8D%83%E5%88%86%E8%A1%A8%E6%89%93%E8%A1%A8.jpg){ width="720" }
-    <figcaption>千分表打表</figcaption>
+    ![Dial-Test-Indicator-Runout-Measurement](../images/docs_design/geometrical-tolerancing_Dial-Test-Indicator-Runout-Measurement.jpg){ width="720" }
+    <figcaption>Dial-Test-Indicator-Runout-Measurement</figcaption>
 </figure>
 
 - 更换对应螺纹车刀，车外螺纹，如下图所示。
 
 <figure markdown="span">
-    ![车外螺纹](../images/docs_design/%E8%BD%A6%E5%A4%96%E8%9E%BA%E7%BA%B9.jpg){ width="720" }
-    <figcaption>车外螺纹</figcaption>
+    ![Turning-External-Thread](../images/docs_design/geometrical-tolerancing_Turning-External-Thread.jpg){ width="720" }
+    <figcaption>Turning-External-Thread</figcaption>
 </figure>
 
 - 后续的车密封凹槽和切断堵头尾部使零件脱落棒料等工序，此处省略。
@@ -170,16 +170,16 @@ GB/T 1958-2017，表B.2 典型方向误差和位置误差的检验操作示例�
 - 端盖上的对应螺纹孔同样存在轴线相对端盖密封面的垂直度误差。图样上两件各注 ⊥ φ0.025（GB/T 1184-1996 表 B3，8 级，>10~16 mm 段），装配时两误差最坏同向叠加，故共同导致的合计公差带直径为 φt = 0.050 mm。功能验收按此合计值换算，无需再对两件逐件分配、也无需逐件测量几何误差——这正是"由定量过渡到针对功能验收"的意义。装配效果如下图所示。
 
 <figure markdown="span">
-    ![密封堵头与端盖装配示意](../images/docs_design/%E5%AF%86%E5%B0%81%E5%A0%B5%E5%A4%B4%E4%B8%8E%E7%AB%AF%E7%9B%96%E8%A3%85%E9%85%8D%E7%A4%BA%E6%84%8F.jpg){ width="720" }
-    <figcaption>密封堵头与端盖装配示意</figcaption>
+    ![Plug-And-End-Cover-Assembly-Schematic](../images/docs_design/geometrical-tolerancing_Plug-And-End-Cover-Assembly-Schematic.jpg){ width="720" }
+    <figcaption>Plug-And-End-Cover-Assembly-Schematic</figcaption>
 </figure>
 
 - 塞尺厚度的确定：按 GB/T 1182-2018 第 17.11.4 条图 134/135，公差带为垂直于基准平面、直径 φt 的圆柱。设螺纹顶端至密封面长度 L = 15 mm、密封面边缘直径 D = 30 mm，则tanθ = φt/L，tanθ = δ/(D/2)，两式联立、不解算 θ，得单侧最大贴合间隙δ = D·φt/(2L) = 30 × 0.050 / (2 × 15) = 0.050 mm。
 - GB/T 22523-2008《塞尺》中 0.02~0.10 mm 段片厚级差为 0.01 mm，0.05 mm 为标准片厚，与 δ 同值，直接命中。<mark>判据：</mark>按规定的拧紧力矩将堵头拧入端盖螺纹孔后，0.05 mm 塞尺沿密封面周圈不得塞入。塞尺插入缝隙的示例图片来自[相关视频](https://www.bilibili.com/video/BV1gq91Y9Enh/?spm_id_from=333.337.search-card.all.click&vd_source=265ffb55f3662d7284d2ecfd914f09a1)。注：此处塞尺只判通止，不给读数。
 
 <figure markdown="span">
-    ![塞尺插入零件间缝隙的示例](../images/docs_design/%E5%A1%9E%E5%B0%BA%E6%8F%92%E5%85%A5%E9%9B%B6%E4%BB%B6%E9%97%B4%E7%BC%9D%E9%9A%99%E7%9A%84%E7%A4%BA%E4%BE%8B.png){ width="720" }
-    <figcaption>塞尺插入零件间缝隙的示例</figcaption>
+    ![Feeler-Gauge-Gap-Inspection-Example](../images/docs_design/geometrical-tolerancing_Feeler-Gauge-Gap-Inspection-Example.png){ width="720" }
+    <figcaption>Feeler-Gauge-Gap-Inspection-Example</figcaption>
 </figure>
 
 ## 5. 小结
