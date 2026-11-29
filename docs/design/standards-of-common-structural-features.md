@@ -168,4 +168,4 @@ GB/T 6403.4-2008，零件倒圆与倒角，要点如下：
 
 ## 更新记录
 
-- November 29，2026：跟新图片External-Thread-Relief-Groove-Correct-Dimensioning-Example，具体为增加外螺纹的垂直度要求。
+- November 29，2026：更新图片External-Thread-Relief-Groove-Correct-Dimensioning-Example，具体为增加外螺纹的垂直度要求。
