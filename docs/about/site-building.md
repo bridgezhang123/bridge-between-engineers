@@ -1,8 +1,11 @@
 # 建站说明
 
-- 在页面底层样式控制、部分组件(如页面底部的社交媒体图标/链接)的实现等网站技术方面，都得益于Codex、GitHub Copilot Chat的帮助，甚至很多是它们直接生成的；也得益于好友王芳佳的指导。自己集成了这些技术，绝大部分精力集中在对机械内容的思考、整理、交流方面。
-- 在利用GitHub作为源站及信息呈现方面，受到 [SurviveSJTU/SurviveSJTUManual](https://github.com/SurviveSJTU/SurviveSJTUManual) 项目的启发较多，表示感谢。
-- 本文档站首页采用了 Material for MkDocs 的模板思路（`template: home.html` + `overrides/home.html`），并结合本站内容做了最小化重构。感谢 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 提供的优秀主题与设计参考。
+!!! tip
+
+    - 在页面底层样式控制、部分组件(如页面底部的社交媒体图标/链接)的实现等网站技术方面，都得益于Codex、GitHub Copilot Chat的帮助，甚至很多是它们直接生成的；也得益于好友王芳佳的指导。自己集成了这些技术，绝大部分精力集中在对机械内容的思考、整理、交流方面。
+    - 在利用GitHub作为源站及信息呈现方面，受到 [SurviveSJTU/SurviveSJTUManual](https://github.com/SurviveSJTU/SurviveSJTUManual) 项目的启发较多，表示感谢。
+    - 本文档站首页采用了 Material for MkDocs 的模板思路（`template: home.html` + `overrides/home.html`），并结合本站内容做了最小化重构。感谢 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) 提供的优秀主题与设计参考。
+
 
 
 

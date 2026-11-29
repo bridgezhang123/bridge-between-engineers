@@ -58,4 +58,5 @@
     - 完成关于/about栏目下的介绍文章。
     - September 27, 2026，新增 cookie 同意管理功能，提升用户隐私保护体验。
     - October 31, 2026，GitHub Actions 的 `python-version: 3.x` 自动选择了 Python 3.15，导致当前 Pillow 依赖无法安装：没有适配的预编译包，源码构建又缺少 JPEG 开发库，因而 MkDocs 部署未执行。随后将 CI Python 固定为 3.13。网站仍可访问是因为 Vercel 部署链路独立于该 Actions 工作流，并不代表 GitHub Actions 成功。
+    - November 14，2026，在每个页面底部新增GitHub Giscus discussions入口。
 - 上述内容的初步完成，基本使文档站形成雏形。

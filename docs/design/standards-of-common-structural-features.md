@@ -165,3 +165,7 @@ GB/T 6403.4-2008，零件倒圆与倒角，要点如下：
     ![Flange-Assembly-Chamfer-and-External-Rounding-Examples](../images/docs_design/standards-of-common-structural-features_Flange-Assembly-Chamfer-and-External-Rounding-Examples.jpg){ width="720" }
     <figcaption>Flange-Assembly-Chamfer-and-External-Rounding-Examples</figcaption>
 </figure>
+
+## 更新记录
+
+- November 29，2026：跟新图片External-Thread-Relief-Groove-Correct-Dimensioning-Example，具体为增加外螺纹的垂直度要求。

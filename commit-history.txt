@@ -1,4 +1,5 @@
-﻿update homepage and cookies.
+﻿update homepage.
+update homepage and cookies.
 add GitHub Giscus discussions for website
 update docs/design/tolerances-on-linear-sizes.md
 update docs/modeling/drawing-template.md
@@ -7,4 +8,3 @@ update: Simplify image naming structure
 update CI configuration(ci.yml).
 add docs/design/standards-of-common-structural-features.md-3
 add docs/design/standards-of-common-structural-features.md-2
-add docs/design/standards-of-common-structural-features.md
