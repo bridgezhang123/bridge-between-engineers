@@ -2,6 +2,20 @@
 
 本页用于记录本站较重要的内容更新、结构调整与页面优化。
 
+## December 5, 2026 (站点邮箱认证配置)
+
+- 排查 `contact@bridgezhang.com` 发往 Gmail 被拒收的问题：退信显示发信 IP `54.254.200.92` 的 SPF 未通过，DKIM 也未通过，错误码为 `550-5.7.26`；问题在邮件身份认证，而非邮件正文。
+- 配置流程：先在企业微信邮箱后台进入“协作 → 邮件 → 安全管理 → DKIM 验证 → 配置”，获取 DKIM 的主机记录和记录值；再在域名 cloud flare DNS 后台添加以下 3 条 TXT 记录：
+
+    | 类型 | 主机记录 | 记录值 |
+    | --- | --- | --- |
+    | TXT | `@` | `v=spf1 include:spf.mail.qq.com ~all` |
+    | TXT | （后台给出的 selector，如 `default._domainkey`） | 后台生成的公钥串，完整复制，别带空格换行 |
+    | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com` |
+
+- 添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。
+- 经验证，Gmail 已能正常接收来自 `contact@bridgezhang.com` 的邮件。
+
 ## September 6, 2026 (提升效率)
 
 - September 6, 2026，在Vs code中编辑文档，图片仅需名称即可，而后交由AI完成特定路径下的图片的引用，当然只需要<mark>给出一个示例引用即可</mark>。
