@@ -2046,6 +2046,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#december-5-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        December 5, 2026 (站点邮箱认证配置)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#september-6-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2176,6 +2187,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#december-5-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        December 5, 2026 (站点邮箱认证配置)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#september-6-2026" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2298,6 +2320,43 @@
 
 <h1 id="_1">更新日志</h1>
 <p>本页用于记录本站较重要的内容更新、结构调整与页面优化。</p>
+<h2 id="december-5-2026">December 5, 2026 (站点邮箱认证配置)</h2>
+<ul>
+<li>排查 <code>contact@bridgezhang.com</code> 发往 Gmail 被拒收的问题：退信显示发信 IP <code>54.254.200.92</code> 的 SPF 未通过，DKIM 也未通过，错误码为 <code>550-5.7.26</code>；问题在邮件身份认证，而非邮件正文。</li>
+<li>
+<p>配置流程：先在企业微信邮箱后台进入“协作 → 邮件 → 安全管理 → DKIM 验证 → 配置”，获取 DKIM 的主机记录和记录值；再在域名 cloud flare DNS 后台添加以下 3 条 TXT 记录：</p>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>主机记录</th>
+<th>记录值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TXT</td>
+<td><code>@</code></td>
+<td><code>v=spf1 include:spf.mail.qq.com ~all</code></td>
+</tr>
+<tr>
+<td>TXT</td>
+<td>（后台给出的 selector，如 <code>default._domainkey</code>）</td>
+<td>后台生成的公钥串，完整复制，别带空格换行</td>
+</tr>
+<tr>
+<td>TXT</td>
+<td><code>_dmarc</code></td>
+<td><code>v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com</code></td>
+</tr>
+</tbody>
+</table>
+</li>
+<li>
+<p>添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。</p>
+</li>
+<li>经过验证，Gmail 已能正常接收来自 <code>contact@bridgezhang.com</code> 的邮件。</li>
+</ul>
 <h2 id="september-6-2026">September 6, 2026 (提升效率)</h2>
 <ul>
 <li>September 6, 2026，在Vs code中编辑文档，图片仅需名称即可，而后交由AI完成特定路径下的图片的引用，当然只需要<mark>给出一个示例引用即可</mark>。</li>
@@ -2385,7 +2444,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 29, 2026 08:44:56 UTC">November 29, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 5, 2026 14:22:18 UTC">December 5, 2026</span>
   </span>
 
     
