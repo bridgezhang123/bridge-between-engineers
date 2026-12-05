@@ -1,4 +1,5 @@
-﻿update docs/design/geometrical-tolerancing.md
+﻿update docs/about/changelog.md
+update docs/design/geometrical-tolerancing.md
 add docs/design/geometrical-tolerancing.md
 update homepage.
 update homepage and cookies.
@@ -7,4 +8,3 @@ update docs/design/tolerances-on-linear-sizes.md
 update docs/modeling/drawing-template.md
 update docs/design/standards-of-common-structural-features.md
 update: Simplify image naming structure
-update CI configuration(ci.yml).

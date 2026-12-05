@@ -14,7 +14,7 @@
     | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com` |
 
 - 添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。
-- 经验证，Gmail 已能正常接收来自 `contact@bridgezhang.com` 的邮件。
+- 经过验证，Gmail 已能正常接收来自 `contact@bridgezhang.com` 的邮件。
 
 ## September 6, 2026 (提升效率)
 
