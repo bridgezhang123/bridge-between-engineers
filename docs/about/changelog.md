@@ -2,20 +2,6 @@
 
 本页用于记录本站较重要的内容更新、结构调整与页面优化。
 
-## December 5, 2026 (站点邮箱认证配置)
-
-- 排查 `contact@bridgezhang.com` 发往 Gmail 被拒收的问题：退信显示发信 IP `54.254.200.92` 的 SPF 未通过，DKIM 也未通过，错误码为 `550-5.7.26`；问题在邮件身份认证，而非邮件正文。
-- 配置流程：先在企业微信邮箱后台进入“协作 → 邮件 → 安全管理 → DKIM 验证 → 配置”，获取 DKIM 的主机记录和记录值；再在域名 cloud flare DNS 后台添加以下 3 条 TXT 记录：
-
-    | 类型 | 主机记录 | 记录值 |
-    | --- | --- | --- |
-    | TXT | `@` | `v=spf1 include:spf.mail.qq.com ~all` |
-    | TXT | （后台给出的 selector，如 `default._domainkey`） | 后台生成的公钥串，完整复制，别带空格换行 |
-    | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com` |
-
-- 添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。
-- 经过验证，Gmail 已能正常接收来自 `contact@bridgezhang.com` 的邮件。
-
 ## September 6, 2026 (提升效率)
 
 - September 6, 2026，在Vs code中编辑文档，图片仅需名称即可，而后交由AI完成特定路径下的图片的引用，当然只需要<mark>给出一个示例引用即可</mark>。
@@ -72,5 +58,20 @@
     - 完成关于/about栏目下的介绍文章。
     - September 27, 2026，新增 cookie 同意管理功能，提升用户隐私保护体验。
     - October 31, 2026，GitHub Actions 的 `python-version: 3.x` 自动选择了 Python 3.15，导致当前 Pillow 依赖无法安装：没有适配的预编译包，源码构建又缺少 JPEG 开发库，因而 MkDocs 部署未执行。随后将 CI Python 固定为 3.13。网站仍可访问是因为 Vercel 部署链路独立于该 Actions 工作流，并不代表 GitHub Actions 成功。
-    - November 14，2026，在每个页面底部新增GitHub Giscus discussions入口。
+    - November 14，2026，在每个页面底部新增GitHub Giscus discussions入口，具体实现可参考AI建议。
+
+- December 5, 2026 (站点邮箱认证配置)
+
+    - 排查 `contact@bridgezhang.com` 发往 Gmail 被拒收的问题：退信显示发信 IP `54.254.200.92` 的 SPF 未通过，DKIM 也未通过，错误码为 `550-5.7.26`；问题在邮件身份认证，而非邮件正文。
+    - 配置流程：先在企业微信邮箱后台进入“协作 → 邮件 → 安全管理 → DKIM 验证 → 配置”，获取 DKIM 的主机记录和记录值；再在域名 cloud flare DNS 后台添加以下 3 条 TXT 记录：
+
+    | 类型 | 主机记录 | 记录值 |
+    | --- | --- | --- |
+    | TXT | `@` | `v=spf1 include:spf.mail.qq.com ~all` |
+    | TXT | （后台给出的 selector，如 `default._domainkey`） | 后台生成的公钥串，完整复制，别带空格换行 |
+    | TXT | `_dmarc` | `v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com` |
+
+    - 添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。
+    - 经过验证，Gmail 已能正常接收来自 `contact@bridgezhang.com` 的邮件。
+    
 - 上述内容的初步完成，基本使文档站形成雏形。

@@ -2349,7 +2349,9 @@
 <h2 id="march-22-2026">March 22, 2026 (文档站建站记录)</h2>
 <ul>
 <li>自March 22, 2026，参考 <a href="https://squidfunk.github.io/mkdocs-material/">Material for MkDocs</a> 的模板思路，结合项目内容完成首页的最小化重构。</li>
-<li>并陆续完成如下内容：<ul>
+<li>
+<p>并陆续完成如下内容：</p>
+<ul>
 <li>为非首页内容页增加 <code>Print</code> 按钮，并补充打印样式。</li>
 <li>接入文档元数据插件，为页面底部补充最近更新、创建时间与贡献者信息，并同步调整构建依赖与 CI 配置。创建时间的数据来源比较复杂，codex在后期完善了两轮(May 4, 2026)方逐步稳定。</li>
 <li>新增 <code>vercel.json</code> 与 <code>.python-version</code>，逐步理顺 Vercel 的构建与部署配置。</li>
@@ -2358,10 +2360,49 @@
 <li>完成关于/about栏目下的介绍文章。</li>
 <li>September 27, 2026，新增 cookie 同意管理功能，提升用户隐私保护体验。</li>
 <li>October 31, 2026，GitHub Actions 的 <code>python-version: 3.x</code> 自动选择了 Python 3.15，导致当前 Pillow 依赖无法安装：没有适配的预编译包，源码构建又缺少 JPEG 开发库，因而 MkDocs 部署未执行。随后将 CI Python 固定为 3.13。网站仍可访问是因为 Vercel 部署链路独立于该 Actions 工作流，并不代表 GitHub Actions 成功。</li>
-<li>November 14，2026，在每个页面底部新增GitHub Giscus discussions入口。</li>
+<li>November 14，2026，在每个页面底部新增GitHub Giscus discussions入口，具体实现可参考AI建议。</li>
 </ul>
 </li>
-<li>上述内容的初步完成，基本使文档站形成雏形。</li>
+<li>
+<p>December 5, 2026 (站点邮箱认证配置)</p>
+<ul>
+<li>排查 <code>contact@bridgezhang.com</code> 发往 Gmail 被拒收的问题：退信显示发信 IP <code>54.254.200.92</code> 的 SPF 未通过，DKIM 也未通过，错误码为 <code>550-5.7.26</code>；问题在邮件身份认证，而非邮件正文。</li>
+<li>配置流程：先在企业微信邮箱后台进入“协作 → 邮件 → 安全管理 → DKIM 验证 → 配置”，获取 DKIM 的主机记录和记录值；再在域名 cloud flare DNS 后台添加以下 3 条 TXT 记录：</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>类型</th>
+<th>主机记录</th>
+<th>记录值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TXT</td>
+<td><code>@</code></td>
+<td><code>v=spf1 include:spf.mail.qq.com ~all</code></td>
+</tr>
+<tr>
+<td>TXT</td>
+<td>（后台给出的 selector，如 <code>default._domainkey</code>）</td>
+<td>后台生成的公钥串，完整复制，别带空格换行</td>
+</tr>
+<tr>
+<td>TXT</td>
+<td><code>_dmarc</code></td>
+<td><code>v=DMARC1; p=none; rua=mailto:contact@bridgezhang.com</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>添加前确认并合并已有 SPF 记录，避免同一域名存在多条 SPF 记录。</li>
+<li>经过验证，Gmail 已能正常接收来自 <code>contact@bridgezhang.com</code> 的邮件。</li>
+</ul>
+</li>
+<li>
+<p>上述内容的初步完成，基本使文档站形成雏形。</p>
+</li>
 </ul>
 
 
@@ -2385,7 +2426,7 @@
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="November 1, 2026 00:06:26 UTC">November 1, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 5, 2026 14:22:18 UTC">December 5, 2026</span>
   </span>
 
     
