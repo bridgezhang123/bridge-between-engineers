@@ -927,17 +927,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. 边界与风险
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#6" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2256,17 +2245,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#5" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        5. 边界与风险
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#6" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2318,25 +2296,48 @@
 <h2 id="2">2. 标准引用</h2>
 <p>GB/T3452由5个部分构成，并全部修改采用自 <a href="https://www.iso.org/standard/85921.html">ISO-3601 Fluid power systems — O-rings</a>：</p>
 <ul>
-<li>GB/T3452.1：尺寸系列及公差。目的是用于尺寸设计或验收。<ul>
+<li>
+<p>GB/T3452.1：尺寸系列及公差。目的是用于尺寸设计或验收。</p>
+<ul>
 <li>标记示例：O形圈 8.75x1.80—G系列/A系列—N级/S级—GB/T 3452.1-2005。</li>
 <li>其中：d1内径/inside diameter = 8.75、d2线径/Diameter sections = 1.80；G为普通系列，A为航空级系列。</li>
 <li>d2线径包括如下系列：1.80、2.65、3.55、5.30、7.00。</li>
+<li>补充：<mark>美标AS-568对应2-XXX系列前缀/Prefix的密封圈</mark>。</li>
 </ul>
 </li>
-<li>GB/T3452.2：外观质量检验规范。<ul>
+<li>
+<p>GB/T3452.2：外观质量检验规范。</p>
+<ul>
 <li>N级为一般级，S级为较高级外观质量。</li>
 </ul>
 </li>
-<li>GB/T3452.3：沟槽尺寸。目的是与O形橡胶密封圈的尺寸相匹配,以达到良好的密封效果。<ul>
+<li>
+<p>GB/T3452.3：沟槽尺寸。目的是与O形橡胶密封圈的尺寸相匹配,以达到良好的密封效果。</p>
+<ul>
 <li>针对径向密封、轴向密封(受内部压力的沟槽、受外部压力的沟槽)两种大类的形式。</li>
 <li>对沟槽尺寸、同轴度公差、表面粗糙度进行了规定。</li>
 <li>明确了压缩率的取值范围。</li>
 </ul>
 </li>
-<li>GB/T3452.4：抗挤压环(挡环)。目的是在高压条件下避免O形圈被挤出。</li>
-<li>GB/T3452.5-2022：弹性体材料规范。目的是评估O形圈弹性体材料(橡胶)的适用性。<ul>
-<li>由工作条件(如工作压力、温度、适用液体等)选择O形圈的材料。由标准的表1、表B.1可整理出如下3种材质的情况：</li>
+<li>
+<p>GB/T3452.4：抗挤压环(挡环/挡圈)。目的是在高压条件下避免O形圈被挤出。</p>
+<ul>
+<li>补充：<mark>美标AS-568对应8-XXX系列前缀/Prefix的挡环/Backup Rings</mark>。</li>
+</ul>
+</li>
+<li>
+<p>GB/T3452.5-2022：弹性体材料规范。目的是评估O形圈弹性体材料(橡胶)的适用性。</p>
+<ul>
+<li>
+<p>材料耐受性：</p>
+<ul>
+<li>耐矿物性：抵抗矿物油、润滑油、液压油等<mark>石油基油类</mark>的能力；</li>
+<li>耐化学性：抵抗酸、碱、溶剂、氧化剂等化学品的能力。</li>
+</ul>
+</li>
+<li>
+<p>由工作条件(如工作压力、温度、适用液体等)选择O形圈的材料。由标准的表1、表B.1可整理出如下3种材质的情况：</p>
+</li>
 </ul>
 </li>
 </ul>
@@ -2372,6 +2373,14 @@
 </table>
 <h2 id="3">3. 实操与模板</h2>
 <h3 id="31">3.1 标准理解</h3>
+<p>常用压力单位汇总：</p>
+<ul>
+<li>Absolute Pressure/绝对压力 = Gauge Pressure/表压/相对压力 + Atmospheric Pressure/大气压。</li>
+<li>Atmospheric，atm = 0.101 MPa ≈ 10 m 水柱≈ 0.68 m 汞柱。</li>
+<li>1 MPa = 10 bar(巴) = 1000 Kpa = 10 000 hPa.</li>
+<li>Meters of seawater，1 msw = 0.1 bar。</li>
+<li>100 PSI(pound-force per square inch) = 6.895 bar(巴)；PSIG：PSI with gauge。</li>
+</ul>
 <p>关于硬度级别：</p>
 <ul>
 <li>IRHD(International Rubber Hardness)硬度：值从0到100，其中0表示极软的材料，100表示极硬的材料。以其精确和科学服务于研发和标准制定。</li>
@@ -2380,18 +2389,28 @@
 <li>Duro，Durometer 的缩写，行业内的通俗叫法、俚语。源于测量硬度的仪器叫“Durometer”，意为“硬度值”。</li>
 </ul>
 <h3 id="32">3.2 决策逻辑</h3>
+<p>说明：</p>
+<ul>
+<li>
+<p>压缩率、材质硬度、工作压力的关系不是凭空想出来的</p>
+<ul>
+<li>需要查阅供应商手册推荐值；成熟产品的选型案例分析、借鉴。</li>
+<li>而且和配合零部件的形位公差、粗糙度相关，因此设计后应有具体压力试验的验证。</li>
+</ul>
+</li>
+</ul>
 <p>GB/T3452.5-2022：弹性体材料规范 部分</p>
 <ul>
 <li>每种材质一般多种硬度级别可选。工作压力越大，硬度参数需相应增大，以增大耐挤出性能。</li>
 </ul>
 <p>GB/T3452.3：沟槽尺寸 部分</p>
 <ul>
-<li>明确压缩率的取值范围，但具体取值需要根据工作压力等工况进行选择。工作压力越大，压缩率应相应的增大，以获得更大的接触应力。压缩率取定后沟槽深度相应确定。</li>
+<li>明确压缩率的取值范围，但具体取值需要根据工作压力等工况进行选择。<mark>工作压力越大，压缩率应相应的增大，以获得更大的接触应力</mark>。压缩率取定后沟槽深度相应确定。</li>
 <li>但压缩率应在国标要求的上限以内，避免导致过大的永久变形，尤其是高温环境。</li>
 <li>在可以几种截面O形圈的情况下，优先选用大截面的O形圈。</li>
 </ul>
 <p>综上所述，基本决策逻辑如下：</p>
-<p><pre class="mermaid"><code>
+<pre class="mermaid"><code>
 flowchart LR
     subgraph A [O形圈材质选择]
         A1[工况：&lt;br&gt;工作温度&lt;br&gt;适用液体]
@@ -2412,15 +2431,10 @@ flowchart LR
     B1 &amp; B2 --&gt; D1
 
 </code></pre>
-其次，留意如下问题chatgpt的回答：</p>
-<p>您好，关于GB/T 3452系列的应用，3452.5里，NBR材料的性能指标，硬度级别90 IRHD时，100℃-72h条件下，压缩永久变形(最大)为35%(gb/t 7759.1),此参数的意义是什么？https://www.bridgezhang.com/design/o_rings-for-fluid-power-systems/此网页提及压缩率的范围,压缩率太大，可能导致过大的永久变形;3452.3提及，如轴向密封时，3.55线径的最大允许压缩率为26%.  具体应用时，材质的最大允许压缩率是否应由材质自身特性决定，如果是，我在设计时，在此范围内即可，是这样吗？</p>
 <h2 id="4">4. 其余要点</h2>
 <ul>
 <li>美国标准<a href="https://www.sae.org/standards/as568-aerospace-size-standard-o-rings/">AS568</a>也是比较常见的标准。</li>
-</ul>
-<h2 id="5">5. 边界与风险</h2>
-<ul>
-<li>暂无。</li>
+<li>密封圈的安装需要使用配套的Lubricants/润滑剂。</li>
 </ul>
 <h2 id="6">6. 小结</h2>
 <ul>
@@ -2448,7 +2462,7 @@ flowchart LR
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="July 30, 2026 14:38:56 UTC">July 30, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 13, 2026 07:17:07 UTC">December 13, 2026</span>
   </span>
 
     
