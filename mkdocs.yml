@@ -162,6 +162,7 @@ extra_javascript:
   - javascripts/mermaid.js
 
   - javascripts/home.js
+  - javascripts/nav-dropdown.js
   - javascripts/print-button.js
   - javascripts/theme-toggle.js
   - javascripts/footer-link.js

@@ -1,0 +1,31 @@
+{% import "partials/tabs-item.html" as item with context %}
+<nav class="md-tabs" aria-label="{{ lang.t('tabs') }}" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      {% for section in nav.items %}
+        {% if section.children and section.children[0].is_index and section.children | length > 1 %}
+          {% set index = section.children[0] %}
+          {% set menu_id = "site-tab-menu-" ~ loop.index %}
+          <li class="md-tabs__item site-tab{% if section.active %} md-tabs__item--active{% endif %}">
+            <a class="md-tabs__link" href="{{ index.url | url }}">
+              {{ item.render_content(index, section) }}
+            </a>
+            <button type="button" class="site-tab-toggle" hidden
+                    popovertarget="{{ menu_id }}" aria-label="{{ section.title | e }}子目录"></button>
+            <ul id="{{ menu_id }}" class="site-tab-menu" popover="auto" hidden>
+              {% for child in section.children[1:] %}
+                <li>
+                  <a href="{{ child.url | url }}"{% if child.active %} aria-current="page"{% endif %}>
+                    {{ child.title | e }}
+                  </a>
+                </li>
+              {% endfor %}
+            </ul>
+          </li>
+        {% else %}
+          {{ item.render(section) }}
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </div>
+</nav>
