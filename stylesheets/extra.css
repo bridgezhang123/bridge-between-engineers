@@ -657,20 +657,17 @@
 .site-tab-toggle::after {
   content: "";
   display: block;
+  width: .4rem;
+  height: .2rem;
   margin: auto;
-  border: .21rem solid transparent;
-  border-top: .26rem solid currentColor;
-  border-bottom: 0;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
 
 .site-tab-toggle:hover,
 .site-tab-toggle:focus-visible,
 .site-tab:has(:popover-open) .site-tab-toggle {
   background: rgb(255 255 255 / 15%);
-}
-
-.site-tab:has(:popover-open) .site-tab-toggle::after {
-  transform: rotate(180deg);
 }
 
 .site-tab-menu {
@@ -707,10 +704,4 @@
 
 .site-tab-menu a[aria-current] {
   font-weight: 700;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .site-tab-toggle::after {
-    transition: transform .15s;
-  }
 }
