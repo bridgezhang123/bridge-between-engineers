@@ -634,3 +634,83 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Desktop tab links and their independent directory buttons */
+.site-tab {
+  display: flex;
+  align-items: center;
+  padding-right: .3rem;
+}
+
+.site-tab .md-tabs__link {
+  margin-top: .1rem;
+}
+
+.site-tab-toggle {
+  width: 1.4rem;
+  height: 1.6rem;
+  border-radius: .2rem;
+  color: inherit;
+  cursor: pointer;
+}
+
+.site-tab-toggle::after {
+  content: "";
+  display: block;
+  margin: auto;
+  border: .21rem solid transparent;
+  border-top: .26rem solid currentColor;
+  border-bottom: 0;
+}
+
+.site-tab-toggle:hover,
+.site-tab-toggle:focus-visible,
+.site-tab:has(:popover-open) .site-tab-toggle {
+  background: rgb(255 255 255 / 15%);
+}
+
+.site-tab:has(:popover-open) .site-tab-toggle::after {
+  transform: rotate(180deg);
+}
+
+.site-tab-menu {
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: .25rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: .3rem;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  box-shadow: var(--md-shadow-z2);
+  font-size: .72rem;
+  line-height: 1.5;
+  list-style: none;
+  white-space: normal;
+  width: max-content;
+  min-width: 9rem;
+  max-width: min(18rem, 95vw);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.site-tab-menu a {
+  display: block;
+  padding: .4rem .65rem;
+  border-radius: .15rem;
+}
+
+.site-tab-menu a:is(:hover, :focus-visible, [aria-current]) {
+  background: var(--md-accent-fg-color--transparent);
+  color: var(--md-accent-fg-color);
+}
+
+.site-tab-menu a[aria-current] {
+  font-weight: 700;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .site-tab-toggle::after {
+    transition: transform .15s;
+  }
+}
