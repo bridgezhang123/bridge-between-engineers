@@ -254,9 +254,23 @@
   设计见解
 
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="site-tab-menu-2" aria-label="设计见解子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="site-tab-menu-2" aria-controls="site-tab-menu-2">
+              
+  
+  
+    
+  
+  设计见解
+
+            </button>
             <ul id="site-tab-menu-2" class="site-tab-menu" popover="auto" hidden>
+              
+                <li>
+                  <a href="../../design/">
+                    总览
+                  </a>
+                </li>
               
                 <li>
                   <a href="../../design/design-philosophy/">
@@ -341,9 +355,23 @@
   建模与图纸
 
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="site-tab-menu-3" aria-label="建模与图纸子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="site-tab-menu-3" aria-controls="site-tab-menu-3">
+              
+  
+  
+    
+  
+  建模与图纸
+
+            </button>
             <ul id="site-tab-menu-3" class="site-tab-menu" popover="auto" hidden>
+              
+                <li>
+                  <a href="../">
+                    总览
+                  </a>
+                </li>
               
                 <li>
                   <a href="./" aria-current="page">
@@ -428,9 +456,23 @@
   制造
 
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="site-tab-menu-4" aria-label="制造子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="site-tab-menu-4" aria-controls="site-tab-menu-4">
+              
+  
+  
+    
+  
+  制造
+
+            </button>
             <ul id="site-tab-menu-4" class="site-tab-menu" popover="auto" hidden>
+              
+                <li>
+                  <a href="../../manufacturing/">
+                    总览
+                  </a>
+                </li>
               
                 <li>
                   <a href="../../manufacturing/cnc-machining/">
@@ -491,9 +533,23 @@
   测量
 
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="site-tab-menu-5" aria-label="测量子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="site-tab-menu-5" aria-controls="site-tab-menu-5">
+              
+  
+  
+    
+  
+  测量
+
+            </button>
             <ul id="site-tab-menu-5" class="site-tab-menu" popover="auto" hidden>
+              
+                <li>
+                  <a href="../../measurement/">
+                    总览
+                  </a>
+                </li>
               
                 <li>
                   <a href="../../measurement/introductions/">
@@ -560,9 +616,23 @@
   关于
 
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="site-tab-menu-7" aria-label="关于子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="site-tab-menu-7" aria-controls="site-tab-menu-7">
+              
+  
+  
+    
+  
+  关于
+
+            </button>
             <ul id="site-tab-menu-7" class="site-tab-menu" popover="auto" hidden>
+              
+                <li>
+                  <a href="../../about/">
+                    总览
+                  </a>
+                </li>
               
                 <li>
                   <a href="../../about/site-building/">
@@ -2650,59 +2720,59 @@
 <p>命名时，对不同类型的零件进行分类处理，有助于后期维护。</p>
 <p>自制件 / In-house Parts
     模板：<code>&lt;Product&gt;_&lt;Version&gt;_&lt;System&gt;_&lt;Seq&gt;_&lt;Name&gt;</code></p>
-<div class="highlight"><pre><span></span><code>示例：
-
-- `ADCP_Sen_Ver0.1_S01_01_Transducer-Head`
-- `ADCP_Sen_Ver0.1_S02_01_Support-Plate`
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>示例：
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>- `ADCP_Sen_Ver0.1_S01_01_Transducer-Head`
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>- `ADCP_Sen_Ver0.1_S02_01_Support-Plate`
 </code></pre></div>
 <p>标准件 / Standard Parts
     模板：<code>&lt;Standard&gt;_&lt;Spec&gt;_&lt;Type&gt;</code></p>
-<div class="highlight"><pre><span></span><code>示例：
-
-- `GB-T-70.1-2000_M5x20_Hex-Socket-Cap-Screw`
-- `GB-T-97.1-2002_5_Plain-Washer`
-
-建议：
-
-- `_` 用于标准号与规格之间的层次分隔
-- `-` 用于类型名称内部的多词组合，如 `Hex-Socket-Cap-Screw`
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>示例：
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>- `GB-T-70.1-2000_M5x20_Hex-Socket-Cap-Screw`
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>- `GB-T-97.1-2002_5_Plain-Washer`
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>
+<a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>建议：
+<a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>
+<a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>- `_` 用于标准号与规格之间的层次分隔
+<a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>- `-` 用于类型名称内部的多词组合，如 `Hex-Socket-Cap-Screw`
 </code></pre></div>
 <p>外购件 / Commercial Parts
     模板：<code>CP_&lt;Type&gt;_&lt;Vendor&gt;_&lt;Model&gt;</code></p>
-<div class="highlight"><pre><span></span><code>示例：
-
-- `CP_Connector_SubConn_BH3M`
-- `CP_Transducer_Sonardyne_AT01`
-
-建议：
-
-- `CP_` 固定前缀表示外购件
-- 供应商与型号之间使用 `_` 连接，保持层级关系清晰
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>示例：
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>- `CP_Connector_SubConn_BH3M`
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>- `CP_Transducer_Sonardyne_AT01`
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>建议：
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>- `CP_` 固定前缀表示外购件
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>- 供应商与型号之间使用 `_` 连接，保持层级关系清晰
 </code></pre></div>
 <h3 id="22">2.2. 推荐目录结构</h3>
 <p>ADCP 示例</p>
-<div class="highlight"><pre><span></span><code>```text
-ADCP/
-├── ADCP_Standard-Parts/
-│   └── GB-T-70.1-2000_M5x20_Hex-Socket-Cap-Screw.sldprt
-├── ADCP_Commercial-Products/
-│   └── CP_Connector_SubConn_BH3M.sldprt
-├── ADCP_Sen_Ver0.1/
-│   ├── ADCP_Sen_S01_Adcp-Instrument/  
-│   │   ├── ADCP_Sen_Ver0.1_S01_01_Transducer-Head.sldprt
-│   │   ├── ADCP_Sen_Ver0.1_S01_02_Housing.sldprt
-│   │   ├── ADCP_Sen_Ver0.1_S01_03_End-Cap.sldprt
-│   │   └── ADCP_Sen_Ver0.1_S01_TA_Adcp-Instrument.sldasm   
-│   ├── ADCP_Sen_S02_Instrument-Fixture/
-│   │   ├── ADCP_Sen_Ver0.1_S02_01_Support-Plate.sldprt
-│   │   ├── ADCP_Sen_Ver0.1_S02_02_Clamp-Plate.sldprt
-│   │   └── ADCP_Sen_Ver0.1_S02_TA_Instrument-Fixture.sldasm
-│   ├── ADCP_Sen_TA/
-│   │   └── ADCP_Sen_Ver0.1_TA.sldasm   
-├── ADCP_Sen_Ver0.2/ 
-├── ADCP_Sen_Ver1.0/
-└── README.md
-```
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>```text
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>ADCP/
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>├── ADCP_Standard-Parts/
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>│   └── GB-T-70.1-2000_M5x20_Hex-Socket-Cap-Screw.sldprt
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>├── ADCP_Commercial-Products/
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>│   └── CP_Connector_SubConn_BH3M.sldprt
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>├── ADCP_Sen_Ver0.1/
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>│   ├── ADCP_Sen_S01_Adcp-Instrument/  
+<a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>│   │   ├── ADCP_Sen_Ver0.1_S01_01_Transducer-Head.sldprt
+<a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>│   │   ├── ADCP_Sen_Ver0.1_S01_02_Housing.sldprt
+<a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>│   │   ├── ADCP_Sen_Ver0.1_S01_03_End-Cap.sldprt
+<a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>│   │   └── ADCP_Sen_Ver0.1_S01_TA_Adcp-Instrument.sldasm   
+<a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>│   ├── ADCP_Sen_S02_Instrument-Fixture/
+<a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>│   │   ├── ADCP_Sen_Ver0.1_S02_01_Support-Plate.sldprt
+<a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>│   │   ├── ADCP_Sen_Ver0.1_S02_02_Clamp-Plate.sldprt
+<a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>│   │   └── ADCP_Sen_Ver0.1_S02_TA_Instrument-Fixture.sldasm
+<a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>│   ├── ADCP_Sen_TA/
+<a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>│   │   └── ADCP_Sen_Ver0.1_TA.sldasm   
+<a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>├── ADCP_Sen_Ver0.2/ 
+<a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>├── ADCP_Sen_Ver1.0/
+<a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>└── README.md
+<a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>```
 </code></pre></div>
 <p>说明：</p>
 <ul>
@@ -2820,7 +2890,7 @@ ADCP/
       <nav class="md-footer__inner md-grid" aria-label="Footer" >
         
           
-          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: 导览">
+          <a href="../" class="md-footer__link md-footer__link--prev" aria-label="Previous: 总览">
             <div class="md-footer__button md-icon">
               
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
@@ -2830,7 +2900,7 @@ ADCP/
                 Previous
               </span>
               <div class="md-ellipsis">
-                导览
+                总览
               </div>
             </div>
           </a>

@@ -635,19 +635,25 @@
   }
 }
 
-/* Desktop tab links and their independent directory buttons */
+/* Desktop section menus */
 .site-tab {
   display: flex;
   align-items: center;
-  padding-right: .3rem;
+  padding-inline: .2rem;
 }
 
 .site-tab .md-tabs__link {
   margin-top: .1rem;
 }
 
+.site-tab-toggle[hidden] {
+  display: none;
+}
+
 .site-tab-toggle {
-  width: 1.4rem;
+  align-items: center;
+  gap: .4rem;
+  padding-inline: .4rem;
   height: 1.6rem;
   border-radius: .2rem;
   color: inherit;
@@ -659,7 +665,6 @@
   display: block;
   width: .4rem;
   height: .2rem;
-  margin: auto;
   background: currentColor;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
 }
@@ -667,6 +672,7 @@
 .site-tab-toggle:hover,
 .site-tab-toggle:focus-visible,
 .site-tab:has(:popover-open) .site-tab-toggle {
+  opacity: 1;
   background: rgb(255 255 255 / 15%);
 }
 
@@ -689,6 +695,13 @@
   max-width: min(18rem, 95vw);
   overflow: auto;
   overscroll-behavior: contain;
+}
+
+.site-tab-menu li:first-child {
+  padding-bottom: .2rem;
+  margin-bottom: .2rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  font-weight: 600;
 }
 
 .site-tab-menu a {
