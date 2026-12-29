@@ -1,4 +1,6 @@
-﻿update: Add display for secondary menu.
+﻿update: Enable hover dropdown menus and move section links to Overview.
+update: Add display for secondary menu-2.
+update: Add display for secondary menu.
 update docs/design/o_rings-for-fluid-power-systems.md
 update docs/about/changelog.md
 update docs/design/geometrical-tolerancing.md
@@ -6,5 +8,3 @@ add docs/design/geometrical-tolerancing.md
 update homepage.
 update homepage and cookies.
 add GitHub Giscus discussions for website
-update docs/design/tolerances-on-linear-sizes.md
-update docs/modeling/drawing-template.md

@@ -10,10 +10,12 @@
             <a class="md-tabs__link" href="{{ index.url | url }}">
               {{ item.render_content(index, section) }}
             </a>
-            <button type="button" class="site-tab-toggle" hidden
-                    popovertarget="{{ menu_id }}" aria-label="{{ section.title | e }}子目录"></button>
+            <button type="button" class="md-tabs__link site-tab-toggle" hidden
+                    popovertarget="{{ menu_id }}" aria-controls="{{ menu_id }}">
+              {{ item.render_content(index, section) }}
+            </button>
             <ul id="{{ menu_id }}" class="site-tab-menu" popover="auto" hidden>
-              {% for child in section.children[1:] %}
+              {% for child in section.children %}
                 <li>
                   <a href="{{ child.url | url }}"{% if child.active %} aria-current="page"{% endif %}>
                     {{ child.title | e }}

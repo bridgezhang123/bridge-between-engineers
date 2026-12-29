@@ -59,7 +59,8 @@
     - September 27, 2026，新增 cookie 同意管理功能，提升用户隐私保护体验。
     - October 31, 2026，GitHub Actions 的 `python-version: 3.x` 自动选择了 Python 3.15，导致当前 Pillow 依赖无法安装：没有适配的预编译包，源码构建又缺少 JPEG 开发库，因而 MkDocs 部署未执行。随后将 CI Python 固定为 3.13。网站仍可访问是因为 Vercel 部署链路独立于该 Actions 工作流，并不代表 GitHub Actions 成功。
     - November 14，2026，在每个页面底部新增GitHub Giscus discussions入口，具体实现可参考AI建议。
-    - December 28，2026，文档站菜单新增显示二级菜单：覆盖局部模板 + CSS + JS。由Codex负责具体实施。
+    - December 28，2026，文档站菜单新增显示二级菜单：覆盖局部模板 + CSS + JS。由Codex负责方案的具体实施。
+    - December 29, 2026，优化桌面端导航，鼠标悬停即可展开二级菜单。带下拉菜单的一级标题不再跳转，栏目首页移至二级菜单首项「总览」。由Codex负责方案的具体实施。
 
 - December 5, 2026 (站点邮箱认证配置)
 

@@ -69,7 +69,7 @@ plugins:
 nav:
   - Home: index.md
   - 设计见解:
-    - 导览: design/index.md
+    - 总览: design/index.md
     - 设计方法: design/design-philosophy.md
     - 常见结构特征的标准: design/standards-of-common-structural-features.md
     - 互换性与测量技术基础: design/interchangeability-and-measurement-background.md
@@ -82,7 +82,7 @@ nav:
     - 液压气动用O形橡胶密封圈: design/o_rings-for-fluid-power-systems.md
     - 大学课程: design/college-courses.md
   - 建模与图纸:
-    - 导览: modeling/index.md
+    - 总览: modeling/index.md
     - 命名标准: modeling/naming-standards.md
     - 建模方式: modeling/modeling-method.md
     - 参数化建模: modeling/parametric-modeling.md
@@ -95,7 +95,7 @@ nav:
     - 模型检查(补充-2): modeling/model-checking.md
     - 提升效率(补充-3): modeling/improve-efficiency.md
   - 制造:
-    - 导览: manufacturing/index.md
+    - 总览: manufacturing/index.md
     - 面向CNC加工的设计笔记: manufacturing/cnc-machining.md
     - 机加工基础: manufacturing/machining-basics.md
     - 工艺规划: manufacturing/process-planning.md
@@ -104,15 +104,15 @@ nav:
     - 热处理知识框架: manufacturing/heat-treatment.md
     - 热处理基础: manufacturing/heat-treatment-foundations.md
   - 测量:
-    - 导览: measurement/index.md
+    - 总览: measurement/index.md
     - 引言: measurement/introductions.md
     - 测量工具: measurement/tools.md
     - 形位公差检验: measurement/gdt.md
     - 质量控制: measurement/quality-control.md
   - 机械资讯:
-    - 导览: mechanical-news/index.md
+    - 总览: mechanical-news/index.md
   - 关于:
-    - 导览: about/index.md
+    - 总览: about/index.md
     - 建站说明: about/site-building.md
     - Cookie 政策: about/cookies-policy.md
     - 协作说明: about/collaboration.md
