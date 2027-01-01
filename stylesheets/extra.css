@@ -643,6 +643,11 @@
 }
 
 @media screen and (min-width: 76.25em) {
+  /* Material disables pointer events on the sticky section heading. */
+  .md-nav--primary.md-nav--lifted > .md-nav__list > .md-nav__item--active > a.md-nav__link {
+    pointer-events: auto;
+  }
+
   .md-nav--primary .site-mobile-section {
     display: none;
   }
