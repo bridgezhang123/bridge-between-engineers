@@ -60,7 +60,8 @@ plugins:
       enable_parallel_processing: false
       enable_git_follow: true
   - git-committers:
-      enabled: !ENV [ENABLE_GIT_COMMITTERS, true]
+      # Local builds and previews should work without the GitHub API.
+      enabled: !ENV [ENABLE_GIT_COMMITTERS, false]
       repository: bridgezhang123/bridge-between-engineers
       branch: main
       docs_path: docs/

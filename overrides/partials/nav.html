@@ -1,0 +1,63 @@
+{% import "partials/nav-item.html" as item with context %}
+{% set class = "md-nav md-nav--primary" %}
+{% if "navigation.tabs" in features %}
+  {% set class = class ~ " md-nav--lifted" %}
+{% endif %}
+{% if "toc.integrate" in features %}
+  {% set class = class ~ " md-nav--integrated" %}
+{% endif %}
+<nav class="{{ class }}" aria-label="{{ lang.t('nav') }}" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="{{ config.extra.homepage | d(nav.homepage.url, true) | url }}" title="{{ config.site_name | e }}" class="md-nav__button md-logo" aria-label="{{ config.site_name }}" data-md-component="logo">
+      {% include "partials/logo.html" %}
+    </a>
+    {{ config.site_name }}
+  </label>
+  {% if config.repo_url %}
+    <div class="md-nav__source">
+      {% include "partials/source.html" %}
+    </div>
+  {% endif %}
+  <ul class="md-nav__list" data-md-scrollfix>
+    {% for nav_item in nav.items %}
+      {% set path = "__nav_" ~ loop.index %}
+      {% if nav_item.children and nav_item.children[0].is_index %}
+        {% set index = nav_item.children[0] %}
+        {% set overview = nav_item.title ~ " " ~ index.title %}
+        {% set nested = nav_item.children | length > 1 %}
+        <li class="md-nav__item{% if nav_item.active %} md-nav__item--active md-nav__item--section{% endif %}{% if nested %} md-nav__item--nested{% endif %}">
+          {% if nested %}
+            <input class="md-nav__toggle md-toggle" type="checkbox" id="{{ path }}"{% if nav_item.active %} checked{% endif %}>
+            <label class="md-nav__link site-mobile-section" for="{{ path }}" id="{{ path }}_label" tabindex="0">
+              {{ item.render_content(nav_item) }}
+              <span class="md-nav__icon md-icon"></span>
+            </label>
+          {% endif %}
+          <a href="{{ index.url | url }}" class="md-nav__link{% if nested %} site-desktop-overview{% endif %}{% if index == page %} md-nav__link--active{% endif %}"{% if index == page %} aria-current="page"{% endif %}>
+            <span class="md-ellipsis">{{ overview | e }}</span>
+          </a>
+          {% if nested %}
+            <nav class="md-nav" data-md-level="1" aria-labelledby="{{ path }}_label" aria-expanded="{{ nav_item.active | tojson }}">
+              <label class="md-nav__title" for="{{ path }}">
+                <span class="md-nav__icon md-icon"></span>
+                {{ item.render_title(nav_item) }}
+              </label>
+              <ul class="md-nav__list" data-md-scrollfix>
+                <li class="md-nav__item site-mobile-section">
+                  <a href="{{ index.url | url }}" class="md-nav__link{% if index == page %} md-nav__link--active{% endif %}"{% if index == page %} aria-current="page"{% endif %}>
+                    <span class="md-ellipsis">{{ overview | e }}</span>
+                  </a>
+                </li>
+                {% for child in nav_item.children[1:] %}
+                  {{ item.render(child, path ~ "_" ~ (loop.index + 1), 2, nav_item) }}
+                {% endfor %}
+              </ul>
+            </nav>
+          {% endif %}
+        </li>
+      {% else %}
+        {{ item.render(nav_item, path, 1) }}
+      {% endif %}
+    {% endfor %}
+  </ul>
+</nav>

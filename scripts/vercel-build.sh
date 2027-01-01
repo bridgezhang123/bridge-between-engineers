@@ -30,4 +30,4 @@ fetch_git_history() {
 fetch_git_history
 
 rm -rf site
-.venv/bin/python -m mkdocs build
+ENABLE_GIT_COMMITTERS="${ENABLE_GIT_COMMITTERS:-true}" .venv/bin/python -m mkdocs build
