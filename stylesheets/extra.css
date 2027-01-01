@@ -635,6 +635,19 @@
   }
 }
 
+/* Mobile drawers list the overview first. Desktop sidebars use it as the heading. */
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary .site-desktop-overview {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .site-mobile-section {
+    display: none;
+  }
+}
+
 /* Desktop section menus */
 .site-tab {
   display: flex;
