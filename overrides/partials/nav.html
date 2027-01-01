@@ -23,7 +23,7 @@
       {% set path = "__nav_" ~ loop.index %}
       {% if nav_item.children and nav_item.children[0].is_index %}
         {% set index = nav_item.children[0] %}
-        {% set overview = nav_item.title ~ " " ~ index.title %}
+        {% set overview = index.title %}
         {% set nested = nav_item.children | length > 1 %}
         <li class="md-nav__item{% if nav_item.active %} md-nav__item--active md-nav__item--section{% endif %}{% if nested %} md-nav__item--nested{% endif %}">
           {% if nested %}
@@ -34,7 +34,10 @@
             </label>
           {% endif %}
           <a href="{{ index.url | url }}" class="md-nav__link{% if nested %} site-desktop-overview{% endif %}{% if index == page %} md-nav__link--active{% endif %}"{% if index == page %} aria-current="page"{% endif %}>
-            <span class="md-ellipsis">{{ overview | e }}</span>
+            {% if not nested %}
+              <span class="md-ellipsis site-mobile-section">{{ nav_item.title | e }}</span>
+            {% endif %}
+            <span class="md-ellipsis{% if not nested %} site-desktop-overview{% endif %}">{{ overview | e }}</span>
           </a>
           {% if nested %}
             <nav class="md-nav" data-md-level="1" aria-labelledby="{{ path }}_label" aria-expanded="{{ nav_item.active | tojson }}">
